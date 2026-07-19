@@ -14,7 +14,7 @@ Building practical tools, web services, and language-learning experiments.
 
 ## About me
 
-I'm **Mitsuki**, online as **MitsukiDoesCode** — a Swiss/Japanese computer science student at **ETH Zurich**.
+I'm **Mitsuki** / **美月**, online as **@MitsukiDoesCode** — a Swiss/Japanese computer science student at **ETH Zurich**.
 
 I like building things that sit somewhere between practical engineering and personal curiosity: web infrastructure, small tools, language-learning workflows, and the occasional idea that randomly appears right before bedtime.
 
